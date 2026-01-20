@@ -1,0 +1,4 @@
+- En las acciones, buscar de, cuando hayan condiciones, anidar los if's, por ejemplo:
+    · Si me piden girar palabras y:
+        - Hay un numero por en medio (n) ==> anidar la condición de que n > 0, entonces, ahí dentro se saca el valor y se le resta 1 'n' y fuera de ese if ya se ha llamado previamente a la función de manera recursiva
+        - Hay una chivato que me marca cuando acabar ==> anidar la condición de que si no es el chivato, entonces, ahí se llame recursivamente y se saque el valor

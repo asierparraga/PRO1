@@ -1,0 +1,7 @@
+Definición: metodo en el que la función o acción se llama a si misma, es decir, crea un "efecto bucle"
+
+!! Para que NO se llame a si misma eternamente y poder salir de la función recursiva, hay que hacer un caso base (caso mas pequeño), y luego un caso sobre n
+
+HAY QUE IMAGINARSELO COMO UNA SERIE DE PROCESOS QUE, DESPUÉS DE ANIDARSE ENTRE ELLOS, SE SALE DE LOS MISMOS, DEL FINAL HASTA EL PRINCIPIO:
+
+En el uso de voids recursivos, hay que tener en cuenta que estos sacarán valor a valor [imprescindibles para los cambios de base]

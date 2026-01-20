@@ -1,0 +1,23 @@
+- SIEMPRE HAY QUE PONER:
+    ·  #include <vector>
+
+- Sirven para guardar una cantidad finita de datos del mismo tipo:
+    - Tienen n tamaño
+    - Índice: [0, n-1]
+
+
+- DECLARACIÓN (3 tipos):
+    · Estándar: vector <tipo> nombre(medida)
+    · Inicialización de valores: vector <tipo> nombre(medida, valor)
+    · Sin tamaño predefinido: vector <tipo> nombre() [habrá que usar push back y pop back]
+
+- PARA RECORRER EL VECTOR --> siempre un for:
+    ·Genérico --> for(int i = 0; i < n; i++) --> !!!!NO PUEDE SER MIENTRAS "i < n-1" YA QUE NO LEERÍA EL ÚLTIMO VALOR
+    ·Puede que hayan casos específico en los que el for varíe
+
+- PARA ACCEDER AL ELEMENTO DEL ÍNDICE --> v[i] (en un for)
+
+- PARA ACCEDER AL ÍNDICE --> i (en un for)
+
+- PARA AHORRAR TRABAJO:
+    ·Poner donde el #include: "typedef" vector<tipo> (palabra por la que sustituyes)
