@@ -1,0 +1,13 @@
+Para crear carpetas:
+    1- Carpetas por cada tema de clase
+    2- Carpetas por problemas de cada tema (P37500)
+    3- En cada carpeta el programa, su ejecutable, sus inputs y sus outputs
+
+
+
+
+
+EJECUTAR PROGRAMAS:
+ 1- Acceder a la terminal
+ 2- Una vez escrito el código, lo compilamos y hacemos su ejecutable: p1++ -o program.x program.cc
+ 3- Comprobamos si se ejecuta correctamente con: ./program.x
